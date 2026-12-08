@@ -9,7 +9,7 @@ A modern, full-stack E-Commerce platform built with **React**, **Node.js/Express
 - `database/`: Database configuration and seeding scripts.
 - `docs/`: System documentation (APIs, schemas, guides, and tests).
 
-## Setup & Running Locally
+## Setup & Running Locallybb
 
 Refer to individual folders for setup, or read the full details in:
 - `docs/setup_instructions.md`
